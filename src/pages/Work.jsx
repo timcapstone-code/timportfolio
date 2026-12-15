@@ -1,5 +1,6 @@
 import ProjectCard from '../components/Projectcard'
-import projects from '../projects'
+import projects from "../data/project";
+
 function Work() {
   return (
     <div className="p-8">

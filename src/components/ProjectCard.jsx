@@ -1,3 +1,5 @@
+import projects from "../data/project";
+
 function ProjectCard(props) {
   return (
     <div className="bg-white rounded-lg shadow p-4">
