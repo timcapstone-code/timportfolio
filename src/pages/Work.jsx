@@ -1,4 +1,4 @@
-import ProjectCard from '../components/Projectcard'
+import ProjectCard from '../components/ProjectCard'
 import projects from "../data/project";
 
 function Work() {

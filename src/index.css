@@ -1,1 +1,139 @@
 @import "tailwindcss";
+
+
+
+
+:root {
+  --purple: #28183D;
+  --dark-purple: #1C102B;
+  --gold: #D4AF37;
+  --lavender: #F6F2FA;
+  --text: #30243D;
+}
+
+/* General page */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--lavender);
+}
+
+/* Navigation */
+nav {
+  background: var(--dark-purple);
+  padding: 18px 6%;
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+/* Main content */
+main {
+  background: var(--lavender);
+  padding: 65px 7%;
+}
+
+/* Profile image */
+main img {
+  max-width: 220px;
+  height: auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Main heading */
+main h1 {
+  color: var(--purple);
+  font-size: clamp(38px, 6vw, 64px);
+  font-weight: 800;
+  margin: 15px 0 5px;
+}
+
+/* Description */
+main p {
+  color: #655873;
+  font-size: 21px;
+  margin-top: 5px;
+  line-height: 1.6;
+}
+
+/* Footer */
+footer {
+  background: var(--dark-purple);
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+  border-top: 4px solid var(--gold);
+}
+
+footer h2,
+footer h3 {
+  color: var(--gold);
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+footer p {
+  color: #E5DDEC;
+  font-size: 17px;
+  margin: 12px 0;
+}
+
+footer a {
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: white;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 20px 10px;
+  }
+
+  nav a {
+    font-size: 15px;
+  }
+
+  main {
+    padding: 45px 25px;
+  }
+
+  main img {
+    max-width: 170px;
+  }
+
+  footer {
+    padding: 35px 15px;
+  }
+}
